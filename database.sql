@@ -1,0 +1,7 @@
+CREATE TABLE Tb_Usuario (
+ id SERIAL PRIMARY KEY,
+ nome TEXT NOT NULL,
+ email TEXT UNIQUE NOT NULL,
+ senha TEXT NOT NULL,
+ tipoUsuario INTEGER NOT NULL
+);
